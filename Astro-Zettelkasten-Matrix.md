@@ -1,5 +1,11 @@
 ﻿# 🧠 Astro-Zettelkasten: Нейроматрица Второго Мозга
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/res/story/03_attic_equation.jpg" alt="Zettelkasten Equations" width="100%" />
+  <br>
+  <em>Синтез фундаментальных астрофизических уравнений и ассоциативной сети воспоминаний</em>
+</p>
+
 В условиях многолетних одиночных экспедиций человеческий разум подвержен когнитивным искажениям и распаду памяти. Для сохранения целостности личности корабль оснащен системой **Astro-Zettelkasten** — кибернетическим «Вторым Мозгом».
 
 ---
@@ -14,6 +20,12 @@
 ---
 
 ## 2. Геймплейное влияние матрицы памяти
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/docs/screens/gui.png" alt="Avionics HUD & Codex" width="100%" />
+  <br>
+  <em>Бортовая телеметрия Astro-Voyager: индикация статуса систем, каталог открытий и навигационный интерфейс</em>
+</p>
 
 Матрица Zettelkasten — это не просто энциклопедия, а активный сюжетный механизм:
 * Анализ заметок о Мистике Пятой и спектрограммах излучения открывает скрытые варианты радиодиалога.

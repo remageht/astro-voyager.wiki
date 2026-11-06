@@ -1,10 +1,22 @@
 ﻿# 📜 Хроники и Персонажи: Мистик Пятой и Арсений
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/res/story/08_bridge_departure.jpg" alt="Bridge Departure" width="100%" />
+  <br>
+  <em>Мостик корабля перед уходом на дальние рубежи глубокого космоса</em>
+</p>
+
 Повествовательный слой **Astro-Voyager** исследует темы изоляции в дальнем космосе, психологической защиты разума перед лицом бесконечности и экзистенциального выбора у горизонта событий.
 
 ---
 
 ## 🎭 Мистик Пятой
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/res/story/finale_fifth_alliance.jpg" alt="Mystic of the Fifth Alliance" width="100%" />
+  <br>
+  <em>Альянс Пятой: хроники тайны Четвёртой и защитные барьеры разума</em>
+</p>
 
 > *«Он загадочен настолько, что это уже не характер, а стиль... Он говорит загадками не потому, что знает тайну, а потому, что не хочет отвечать».*
 
@@ -21,6 +33,12 @@
 ---
 
 ## 🌌 Арсений «Палач ложных надежд»
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/res/story/finale_horizon.jpg" alt="Horizon 7th Finale" width="100%" />
+  <br>
+  <em>Седьмой финал: горизонт событий, принятие необратимости времени и кульминация пути Арсения</em>
+</p>
 
 Арсений — ключевая фигура дальних рубежей. Встреча с ним на исследовательской станции ставит точку в наивных представлениях о покорении сингулярности.
 

@@ -1,5 +1,11 @@
 ﻿# ⚙️ Архитектура Движка и Инженерия
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/docs/screens/warp_tunnel_hero.png" alt="Warp Tunnel Shaders" width="100%" />
+  <br>
+  <em>Процедурные релятивистские GLSL-шейдеры варп-туннеля и пространственных деформаций</em>
+</p>
+
 **Astro-Voyager** спроектирован как высокопроизводительное специализированное приложение на чистом **C++20** и **OpenGL 3.3 Core Profile**, свободное от тяжеловесных готовых игровых движков.
 
 ---
@@ -15,6 +21,14 @@
   * `Binet.cpp`: аналитико-численное решение уравнения Бине для проверки точности.
   * `Kerr.cpp`: уравнения Картера для вычисления фотонной сферы вращающейся черной дыры.
 * **Каталог станций:** `res/catalog.json` и синхронное C++ зеркало `Catalog.cpp`.
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/remageht/astro-voyager/main/docs/screens/ring_ship_turntable.png" alt="Ring Ship Turntable PBR" width="100%" />
+  <br>
+  <em>Конвейер визуализации геометрии корпуса, IBL-освещения и излучающих элементов катушек Алькубьерре</em>
+</p>
 
 ### OpenGL Renderer (`ASTROVOYAGER_ENABLE_GL=ON`)
 * **Оконная система:** GLFW 3.4 + контекст OpenGL 3.3 Core (система VSync, переключение экранов).
